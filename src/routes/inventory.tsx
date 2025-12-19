@@ -185,7 +185,7 @@ function InventoryPage() {
     <DashboardLayout>
       <div className="space-y-6">
         {/* Page Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 animate-fade-in">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[hsl(213_52%_24%)] to-[hsl(213_52%_35%)] flex items-center justify-center shadow-navy">
               <Package className="w-6 h-6 text-white" />

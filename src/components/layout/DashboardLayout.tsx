@@ -1,4 +1,4 @@
-import { ReactNode, useState, createContext, useContext } from 'react'
+import { useState, createContext, useContext, type ReactNode } from 'react'
 import { cn } from '~/lib/utils'
 import { Sidebar } from './Sidebar'
 import { DashboardHeader } from './DashboardHeader'
@@ -31,7 +31,7 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
                 {/* Main Content */}
                 <main
                     className={cn(
-                        'pt-16 min-h-screen transition-all duration-300',
+                        'relative z-0 pt-16 min-h-screen transition-all duration-300',
                         sidebarCollapsed ? 'pl-[72px]' : 'pl-64'
                     )}
                 >
