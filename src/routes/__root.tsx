@@ -21,33 +21,61 @@ export const Route = createRootRouteWithContext<{
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'TanStack Start Starter',
+        title: 'Tây Dương ERP - Enterprise Resource Planning',
+      },
+      {
+        name: 'description',
+        content: 'Professional ERP system for Tây Dương Corporation - Manage inventory, orders, and business operations efficiently.',
       },
     ],
     links: [
       { rel: 'stylesheet', href: appCss },
+      // Google Fonts - Inter
+      {
+        rel: 'preconnect',
+        href: 'https://fonts.googleapis.com',
+      },
+      {
+        rel: 'preconnect',
+        href: 'https://fonts.gstatic.com',
+        crossOrigin: 'anonymous',
+      },
+      {
+        rel: 'stylesheet',
+        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap',
+      },
       {
         rel: 'apple-touch-icon',
         sizes: '180x180',
-        href: '/apple-touch-icon.png',
+        href: '/Logo Tây Dương tách nền.png',
       },
       {
         rel: 'icon',
         type: 'image/png',
         sizes: '32x32',
-        href: '/favicon-32x32.png',
+        href: '/Logo Tây Dương tách nền.png',
       },
       {
         rel: 'icon',
         type: 'image/png',
         sizes: '16x16',
-        href: '/favicon-16x16.png',
+        href: '/Logo Tây Dương tách nền.png',
       },
-      { rel: 'manifest', href: '/site.webmanifest', color: '#fffff' },
-      { rel: 'icon', href: '/favicon.ico' },
+      { rel: 'manifest', href: '/site.webmanifest', color: '#1e3a5f' },
+      { rel: 'icon', href: '/Logo Tây Dương tách nền.png' },
     ],
   }),
-  notFoundComponent: () => <div>Route not found</div>,
+  notFoundComponent: () => (
+    <div className="min-h-screen flex items-center justify-center bg-background">
+      <div className="text-center">
+        <h1 className="text-6xl font-bold text-primary mb-4">404</h1>
+        <p className="text-muted-foreground mb-6">Page not found</p>
+        <a href="/" className="text-accent hover:underline">
+          Go back home
+        </a>
+      </div>
+    </div>
+  ),
   component: RootComponent,
 })
 
@@ -61,11 +89,11 @@ function RootComponent() {
 
 function RootDocument({ children }: { children: React.ReactNode }) {
   return (
-    <html>
+    <html lang="en">
       <head>
         <HeadContent />
       </head>
-      <body>
+      <body className="antialiased">
         {children}
         <Scripts />
       </body>
